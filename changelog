@@ -1846,3 +1846,7 @@ ter greauxetal_19.
 820) 010123-temp  Not a new inversion.  Compute uncertainties.
 
 821) 010123.  Not a new inversion.  Include softening of shear modulus of st according to hellwigetal_03.  This was previously implemented in forward code, but completely ignored in inversion.
+
+Note: Feb. 9, 2025.  Changed code to accommodate generalized temperature exponent of electronic term.  The exponent is specified by 
+apar(ispec,33), formerly the Einstein-Debye switch.  As a result I edited the following parameter files, setting the expononent for
+which the value of 2 was formerly hard coded: fea, feg, fee.

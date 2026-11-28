@@ -31,7 +31,7 @@
              0.00000        q_2A_2 (anharmonic contribution)                  
              0.00000        High Temperature Approximation (1=yes)            
              0.00000        Birch-Murnaghan (0) or Vinet (1)                  
-             1.00000        Einstein (0) or Debye (1)                         
+             2.00000        Einstein (0) or Debye (1)                         
              0.00000        Zero Point Pressure (1=yes)                       
             91.00000        Ambient Shear Modulus                             
              2.33869        Pressure Derivative                               
